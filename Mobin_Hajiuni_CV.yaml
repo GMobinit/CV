@@ -41,6 +41,10 @@ cv:
           - Integrated external authentication and implemented role-based access control and password recovery.
           - Maintained Flyway migrations and OpenAPI documentation in Swagger UI. Covered workflows with unit, PostgreSQL
             integration, HTTP endpoint, and concurrency tests. Used AI-assisted development to refine requirements and review code.
+          - Provisioned isolated sandbox environments with Docker Compose and Dokploy for development, integration testing,
+            and pre-production validation, running backend services, customer and admin frontends, PostgreSQL, Redis, and file storage.
+          - Managed container networking, persistent volumes, secrets, domain routing, and Google Cloud Storage integration.
+            Established repeatable procedures for deployment, verification, troubleshooting, and teardown.
       - company: Numevi
         position: Senior Backend Engineer
         date:
@@ -98,50 +102,18 @@ cv:
         highlights:
           - Construction engineer in a 280 bed hospital.
           - Technical office expert in Iran Mall project
-    education:
-      - institution: Staff Training Center at University Of Tehran
-        area: Comprehensive Data Science Specialization
-        degree: null
-        date: 2026/09/26
-        start_date:
-        end_date: 
-        location: Iran
-        summary: It was a 350 hours online course with 10 modules. The course covered a wide range of topics in data science, including data analysis, machine learning, deep learning, and natural language processing.
-        highlights:
-      - institution: Anisa Linux House
-        area: Linux System
-        degree: LPIC-1
-        date: 2021/07/01
-        start_date:
-        end_date: 
-        location: Iran
-        summary: a 3-month online course with 60 hours of training. The course covered a wide range of topics in Linux system administration, including installation, configuration, and troubleshooting.
-        highlights:     
-      - institution: BIHE
-        area: Computer Engineering
-        degree: null
-        date:
-        start_date: 2018-07
-        end_date: 
-        location: Iran
-        summary:
-        highlights:
-      - institution: BIHE
-        area: Civil Engineering
-        degree: BS
-        date:
-        start_date: 2011-07
-        end_date: 2016-09
-        location: Iran
-        summary:
-        highlights:
+    Education and Training:
+      - name: Comprehensive Data Science Specialization
+        date: 2026-09
+        summary: University of Tehran, Staff Training Center. 350 hours covering data analysis, machine learning,
+          deep learning and natural language processing.
+      - name: Linux System Administration (LPIC-1 course)
+        date: 2021-07
+        summary: Anisa Linux House. 60 hours of training in installation, configuration and troubleshooting.
+      - name: BS in Civil Engineering
+        date: 2016-09
+        summary: BIHE, Iran
     projects:
-      - name: Sandbox Environment Deployment
-        highlights:
-          - Provisioned isolated Docker Compose and Dokploy environments for development, integration testing, and
-            pre-production validation, running backend services, customer and admin frontends, PostgreSQL, Redis, and file storage.
-          - Managed container networking, persistent volumes, secrets, domain routing, and Google Cloud Storage integration.
-            Established repeatable procedures for deployment, verification, troubleshooting, and teardown.
       - name: Hand Gesture Recognition Model
         date: '2025'
         start_date: 
