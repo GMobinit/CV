@@ -15,17 +15,56 @@ cv:
   custom_connections:
   sections:
     Introduction:
-      - I am a backend developer skilled in designing and building modular, high-throughput systems. My work primarily involves
-        creating scalable architectures, and I am now developing proficiency in Data Science and Machine Learning. I have
-        successfully deployed production systems that utilize retrieval-augmented generation (RAG) and intelligent agents. My goal is
-        to apply my strong foundation in software engineering to develop more sophisticated, data-informed applications.
+      - Backend engineer specializing in Kotlin, JVM applications, and REST APIs. Designs modular, high-throughput systems
+        with transactional business workflows, secure third-party integrations, and automated tests. Has deployed production
+        features using retrieval-augmented generation (RAG) and AI agents.
     Experience:
+      - company: ArtmanSoft
+        position: Senior Backend Engineer
+        summary: Developing a car rental backend for the Kuwait market using Kotlin, Ktor, and PostgreSQL.
+        date:
+        start_date: 2026-09
+        end_date: present
+        highlights:
+          - Designed a hybrid architecture combining a Kotlin modular monolith for fleet and booking workflows
+            with independent Go microservices for messaging and file management, integrated through HTTP APIs.
+          - Implemented vehicle availability, pickup location management, and transactional booking workflows with dynamic
+            pricing, payment deadlines, automatic expiration, and concurrency controls for simultaneous requests.
+          - Built digital rental contracts with versioned templates, document preparation, customer consent tracking,
+            electronic signature verification, and secure evidence storage with administrative access. Used database locking
+            to prevent duplicate submissions.
+          - Implemented Message Nexus, a Go messaging service with HTTP and Kafka interfaces, a transactional outbox,
+            and retry handling for asynchronous delivery. Integrated email and WhatsApp workflows with webhook processing,
+            delivery tracking, and conversation management.
+          - Implemented and integrated a Go file service backed by Google Cloud Storage, supporting validated uploads,
+            public and private storage, and access-controlled downloads for rental documents and customer media.
+          - Integrated external authentication and implemented role-based access control and password recovery.
+          - Maintained Flyway migrations and OpenAPI documentation in Swagger UI. Covered workflows with unit, PostgreSQL
+            integration, HTTP endpoint, and concurrency tests. Used AI-assisted development to refine requirements and review code.
+      - company: Numevi
+        position: Senior Backend Engineer
+        date:
+        start_date: 2026-06
+        end_date: present
+        summary: Developing an e-commerce backend using Kotlin, Spring Boot, PostgreSQL, and Redis.
+        highlights:
+          - Built a modular monolith with service-based module boundaries for authentication, product catalog, orders, and payments.
+          - Integrated Amazon Business product search and details with Redis-backed token caching, coordinated token refresh,
+            and rate limiting across backend instances.
+          - Implemented checkout for Amazon and custom products, configurable pricing fees, currency conversion,
+            and idempotent payment preparation.
+          - Integrated MTN MoMo payments with verified callbacks and retry handling.
+          - Built role-protected administration APIs for paginated order tracking, customer search, pricing fees,
+            and exchange-rate management.
+          - Configured Kubernetes delivery through Helm and GitLab CI, including environment-specific integration secrets
+            and hardened container settings.
+          - Used AI-assisted, specification-driven development with regression and PostgreSQL integration tests,
+            maintaining handwritten OpenAPI contracts alongside endpoint changes.
       - company: Luminatech
         position: Backend Developer
         date:
         start_date: 2023-06
-        end_date: present
-        location: São Paulo, SP
+        end_date: 2026-06
         summary:
           Working as a Backend developer in Tisitano, an online market place for African countries with more than 1 million downloads
           in google play.
@@ -60,6 +99,24 @@ cv:
           - Construction engineer in a 280 bed hospital.
           - Technical office expert in Iran Mall project
     education:
+      - institution: Staff Training Center at University Of Tehran
+        area: Comprehensive Data Science Specialization
+        degree: null
+        date: 2026/09/26
+        start_date:
+        end_date: 
+        location: Iran
+        summary: It was a 350 hours online course with 10 modules. The course covered a wide range of topics in data science, including data analysis, machine learning, deep learning, and natural language processing.
+        highlights:
+      - institution: Anisa Linux House
+        area: Linux System
+        degree: LPIC-1
+        date: 2021/07/01
+        start_date:
+        end_date: 
+        location: Iran
+        summary: a 3-month online course with 60 hours of training. The course covered a wide range of topics in Linux system administration, including installation, configuration, and troubleshooting.
+        highlights:     
       - institution: BIHE
         area: Computer Engineering
         degree: null
@@ -79,6 +136,12 @@ cv:
         summary:
         highlights:
     projects:
+      - name: Sandbox Environment Deployment
+        highlights:
+          - Provisioned isolated Docker Compose and Dokploy environments for development, integration testing, and
+            pre-production validation, running backend services, customer and admin frontends, PostgreSQL, Redis, and file storage.
+          - Managed container networking, persistent volumes, secrets, domain routing, and Google Cloud Storage integration.
+            Established repeatable procedures for deployment, verification, troubleshooting, and teardown.
       - name: Hand Gesture Recognition Model
         date: '2025'
         start_date: 
@@ -89,29 +152,40 @@ cv:
           - Developed a computer vision model using OpenCV and TensorFlow to process real-time webcam feeds.
           - Achieved recognition of 8 distinct hand gestures.
       - name: Voice to Invoice
-        date: '2021'
+        date: '2026'
         start_date:
         end_date:
         location: 
         summary: Simple bot to ingest voices and generate invoice 
         highlights:
           - Engineering an automated pipeline utilizing a Telegram bot to ingest voice messages.
-          -  Integrated a LLM to parse audio and generate customized invoices.
+          - Integrated a LLM to parse audio and generate customized invoices.
     skills:
       - label: Languages
         details: Persian, English
       - label: Programming Languages
-        details: Java, Kotlin, Python, PHP, R, Bash Script
+        details: Java, Kotlin, Go, Python, PHP, R, Bash Script
       - label: Frameworks
-        details: gRPC, Spring Boot, Langchain & Langsmith, Symfony, TensorFlow, TDD Development
+        details: gRPC, Spring Boot, Ktor, Kotlin Coroutines, Gin, Langchain & Langsmith, Symfony, TensorFlow, TDD Development
       - label: Databases
-        details: MongoDb, MySql, PostgreSql, Elasticsearch
+        details: MongoDb, MySql, PostgreSql, Elasticsearch, Redis, Exposed ORM, Flyway, Transaction Management, Concurrency Control
       - label: Infrastructure
-        details: Kubernetes, Docker, CI/CD, Git
+        details: Kubernetes, Docker, Docker Compose, Dokploy, Traefik, Helm, GitLab CI, CI/CD, Container Registries,
+          Google Cloud Storage, IAM, Service Accounts
+      - label: Development Tools
+        details: Git, Gradle Kotlin DSL
       - label: Architecture
-        details: Event-driven systems, Microservices, Monolithic, REST API
+        details: Event-driven systems, Microservices, Monolithic, Modular Monoliths, Hexagonal Architecture, Dependency Injection,
+          Domain Modeling, Transactional Outbox, Idempotency
       - label: AI/Automation Tools
-        details: N8N, RAG Pipelines
+        details: N8N, RAG Pipelines, AI-assisted Development, Specification-driven Development
+      - label: Messaging
+        details: Kafka,RabbitMQ, Asynchronous Messaging, Retry and Dead-letter Queue Handling
+      - label: API Engineering
+        details: REST APIs, OpenAPI/Swagger, AsyncAPI, Webhooks, Third-party API Integration, Authentication, Role-based Access Control, Rate Limiting
+      - label: Testing
+        details: Integration Testing, HTTP Endpoint Testing, Contract Testing, Concurrency Testing, Kotlin Test, Ktor Test Host,
+          Mocking, Testcontainers
       - label: Soft Skills
         details: Critical Thinking, Debugging & Diagnostics, Effective Communication, Fast Learning, Problem Solving,  System Design, Team Collaboration, Time Management
   
@@ -193,7 +267,7 @@ design:
   entries:
   #   date_and_location_width: 4.15cm
   #   side_space: 0.2cm
-  #   space_between_columns: 0.1cm
+  #    space_between_columns: 0.05cm
   #   allow_page_break: false
   #   short_second_row: true
   #   summary:
@@ -281,7 +355,7 @@ locale:
   #   - November
   #   - December
 settings:
-  current_date: '2026-01-27'
+  current_date: '2026-12-12'
   render_command:
     design:
     locale:
