@@ -49,7 +49,7 @@ cv:
         position: Senior Backend Engineer
         date:
         start_date: 2026-06
-        end_date: present
+        end_date: 2026-11
         summary: Developing an e-commerce backend using Kotlin, Spring Boot, PostgreSQL, and Redis.
         highlights:
           - Built a modular monolith with service-based module boundaries for authentication, product catalog, orders, and payments.
