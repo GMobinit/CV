@@ -20,7 +20,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.13.11'
+          python-version: '3.16'
 
       - name: Install RenderCv
         run: pip install -r requirements.txt
